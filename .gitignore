@@ -1,0 +1,4 @@
+# This repository hosts public releases and documentation only.
+# Plugin builds are attached as assets to GitHub Releases, not committed here.
+*.zip
+.DS_Store
