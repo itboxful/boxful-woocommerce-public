@@ -4,6 +4,10 @@ All notable changes to *Boxful for WooCommerce* are documented here. Each entry 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2]
+
+Maintenance release. Same feature set as 1.0.1, republished as the current version so existing 1.0.1 installations receive the update.
+
 ## [1.0.1]
 
 ### Added
