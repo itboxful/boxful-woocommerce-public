@@ -1,18 +1,18 @@
 # Boxful for WooCommerce
 
-Sync your WooCommerce orders with [Boxful](https://goboxful.com) for shipping and fulfillment.
+Connect your WooCommerce store to [Boxful](https://goboxful.com) and manage every order's shipping and fulfillment from one place.
 
 This repository hosts the official public releases of the *Boxful for WooCommerce* plugin. Download the latest version from the [Releases](../../releases/latest) page, or let the plugin update itself once installed.
 
 ## Overview
 
-Boxful for WooCommerce connects your online store to Boxful's shipping and fulfillment network, so every order flows to Boxful without manual re-entry.
+Boxful for WooCommerce links your store to Boxful's fulfillment network. Orders move to Boxful automatically, and a dedicated panel inside your WordPress admin gives you a clear view of each order and your account.
 
-- **Order sync** — new and updated WooCommerce orders are sent to Boxful automatically.
-- **Fulfillment ready** — orders reach the warehouse for pick, pack and ship.
-- **Retry pending orders** — orders that did not reach Boxful are flagged and can be re-sent in one action.
-- **Live shipping rates** — quote Boxful shipping at checkout.
-- **Automatic updates** — the plugin keeps itself up to date from this repository, with no manual re-uploads.
+- **Automatic order sync** — new and updated WooCommerce orders are sent to Boxful as they happen, with no manual re-entry.
+- **Order panel** — a single table in your admin lists your orders alongside their Boxful status, so you always know where each one stands.
+- **Store overview** — see your connected account and store details at a glance, pulled live from Boxful.
+- **One-click connection** — link your store to Boxful through a guided setup, and jump to the Boxful dashboard when you need the full picture.
+- **Automatic updates** — the plugin keeps itself up to date from this repository, with no files to upload by hand.
 
 ## Requirements
 
@@ -31,7 +31,7 @@ Boxful for WooCommerce connects your online store to Boxful's shipping and fulfi
 
 ## Updates
 
-Once installed, the plugin checks this repository for new releases and updates itself through WordPress's standard update flow — the same mechanism used by plugins from the WordPress.org directory. Updates appear on your **Plugins** page and, with automatic updates enabled, install on their own. No files need to be uploaded by hand.
+Once installed, the plugin checks this repository for new releases and updates itself through WordPress's standard update flow — the same mechanism used by plugins from the WordPress.org directory. Updates appear on your **Plugins** page and, with automatic updates enabled, install on their own.
 
 ## Support
 

@@ -7,13 +7,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [1.0.1]
 
 ### Added
-- Retry flow for pending orders: orders that didn't reach Boxful are flagged and can be re-sent, individually or in bulk.
-- Self-updating: the plugin now checks this repository for new releases and updates through WordPress's native update flow.
+- Automatic updates: the plugin checks this repository for new releases and updates through WordPress's native update flow.
+- Order panel now shows each order's Boxful status, with the option to send orders individually or in bulk.
 
 ### Changed
-- Clearer order status in the Boxful panel (sent / rejected / failed).
+- Clearer per-order status in the Boxful panel.
 
 ## [1.0.0]
 
 ### Added
-- Initial release: WooCommerce order sync, fulfillment integration and live shipping rates with Boxful.
+- Initial release: WooCommerce order sync and store connection with Boxful.
